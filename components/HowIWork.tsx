@@ -10,7 +10,7 @@ export default function HowIWork() {
             How I approach delivery
           </h2>
           <p className="mt-3 max-w-[620px] text-text-secondary">
-            Four habits I bring to every project, regardless of size or client.
+            The habits I bring to every project, regardless of size, client, or stack.
           </p>
         </Reveal>
 

@@ -1,4 +1,5 @@
 import Hero from "@/components/Hero";
+import Capabilities from "@/components/Capabilities";
 import SelectedWork from "@/components/SelectedWork";
 import HowIWork from "@/components/HowIWork";
 import Journey from "@/components/Journey";
@@ -9,6 +10,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <Capabilities />
       <SelectedWork />
       <HowIWork />
       <Journey />

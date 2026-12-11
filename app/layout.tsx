@@ -18,6 +18,7 @@ export const metadata: Metadata = {
     template: `%s — ${site.name}`,
   },
   description: site.tagline,
+  keywords: [...site.keywords],
   openGraph: {
     type: "website",
     title: `${site.name} — ${site.role}`,
@@ -43,6 +44,7 @@ const personSchema = {
   email: `mailto:${site.email}`,
   url: site.url,
   sameAs: [site.linkedin],
+  knowsAbout: [...site.keywords],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

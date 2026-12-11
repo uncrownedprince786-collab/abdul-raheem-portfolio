@@ -55,6 +55,9 @@ export default function Contact() {
               Looking for someone who can own delivery end-to-end? Let&rsquo;s
               talk.
             </p>
+            <p className="mt-4 max-w-[440px] text-[15px] text-accent-soft">
+              {site.availability}
+            </p>
 
             <div className="mt-8 space-y-3 text-[15px]">
               <p>

@@ -155,13 +155,14 @@ function buildPrompt({ topic, keyword, existing }) {
     .map((p) => `- ${p.title} (keyword: ${p.focusKeyword})`)
     .join("\n");
 
-  return `You are writing a blog post for the personal site of Abdul Raheem, an experienced Technical Project Manager (7+ years), currently Product Manager & QA Lead.
+  return `You are writing a blog post for the personal site of Abdul Raheem, an experienced Technical Project Manager and Product Architect (7+ years), currently Product Manager, Product Architect & QA Lead, who also delivers AI-integrated apps and agentic automation.
 
 TONE RULES (strict):
 - Write like a calm, experienced professional. Practical and specific.
 - Short paragraphs. Use "I" when referring to real experience.
 - NEVER use these words: leverage, synergy, cutting-edge, disrupt, game-changer, next-gen.
-- Do not sound salesy or like a LinkedIn guru. No hype. Keep AI mentions practical and minimal.
+- Do not sound salesy or like a LinkedIn guru. No hype. Keep AI mentions practical and concrete.
+- Never name specific AI tools or assistants. If AI comes up, describe it as developing products with the help of AI.
 - Length: 700-1200 words.
 
 SEO RULES:

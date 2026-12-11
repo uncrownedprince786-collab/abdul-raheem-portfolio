@@ -1,6 +1,6 @@
 # Abdul Raheem — Portfolio & Blog
 
-Professional site for **Abdul Raheem — Technical Project Manager**. Clean, calm, light theme. No AI hype, no robots, just solid delivery.
+Professional site for **Abdul Raheem — Technical Project Manager & Product Architect**. Clean, calm, light theme. No AI hype, no robots, just solid delivery.
 
 Built with **Next.js (App Router) + TypeScript + Tailwind CSS v4**. Blog is MDX-based with a daily auto-publish pipeline.
 
@@ -24,7 +24,7 @@ npm start
 
 ```
 app/
-  page.tsx            Home (Hero → Work → Approach → Journey → Writing → Contact)
+  page.tsx            Home (Hero → What I Do → Work → Approach → Journey → Writing → Contact)
   layout.tsx          Inter font, SEO, Person JSON-LD
   data.ts             All site content (projects, principles, journey)
   globals.css         Design tokens + base styles

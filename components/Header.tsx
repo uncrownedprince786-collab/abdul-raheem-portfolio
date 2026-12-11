@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 
 const nav = [
+  { href: "/#services", label: "What I Do" },
   { href: "/#work", label: "Work" },
   { href: "/#approach", label: "Approach" },
   { href: "/#journey", label: "Journey" },

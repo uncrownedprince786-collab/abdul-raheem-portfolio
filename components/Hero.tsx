@@ -18,7 +18,7 @@ export default function Hero() {
             {site.role}
           </p>
           <h1 className="text-[2.1rem] font-semibold leading-[1.15] tracking-tight text-text sm:text-[2.9rem]">
-            I help teams deliver software without the usual chaos.
+            I design products, then make sure they actually ship.
           </h1>
           <p className="mt-6 max-w-[640px] text-lg text-text-secondary">
             {site.tagline}

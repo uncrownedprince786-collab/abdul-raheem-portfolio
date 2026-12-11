@@ -1,13 +1,51 @@
 export const site = {
   name: "Abdul Raheem",
-  role: "Technical Project Manager",
+  role: "Technical Project Manager & Product Architect",
   tagline:
-    "Technical Project Manager with 7+ years of experience turning unclear requirements into shipped products — across web, mobile, and SaaS.",
-  email: "pro.engrraheem@gmail.com",
+    "Technical Project Manager and Product Architect with 8 years turning unclear requirements into designed, approved, and shipped products — across web, mobile, SaaS, e-commerce, and AI-integrated apps.",
+  email: "contactabdulraheem@gmail.com",
   linkedin: "https://linkedin.com/in/abdul-raheem-3489b3107",
   linkedinLabel: "linkedin.com/in/abdul-raheem-3489b3107",
   url: "https://abdulraheem-pm.vercel.app",
+  availability:
+    "Open to remote roles worldwide, and open to relocation for the right team.",
+  keywords: [
+    "Technical Project Manager",
+    "Product Architect",
+    "Product Management",
+    "Requirements Gathering",
+    "Agentic Automation",
+    "AI Product Management",
+    "AI-Integrated Applications",
+    "Delivery Management",
+    "QA Leadership",
+    "SaaS",
+  ],
 } as const;
+
+export type Capability = {
+  title: string;
+  body: string;
+};
+
+export const capabilities: Capability[] = [
+  {
+    title: "Delivery & project management",
+    body: "Scoping, planning, risk, and stakeholder management across distributed teams — so work stays predictable from kickoff to release.",
+  },
+  {
+    title: "Product architecture",
+    body: "Client conversations turned into requirements, user flows, and approved mockups — then into a build plan engineering can execute without guessing.",
+  },
+  {
+    title: "Quality & release ownership",
+    body: "Test strategy, QA coordination, UAT, and release readiness, so what ships is what was actually agreed.",
+  },
+  {
+    title: "Agentic automation & AI-integrated apps",
+    body: "AI features and agentic workflows designed into real products — multi-step automations, assistants, and integrations with the systems a business already runs on.",
+  },
+];
 
 export type Project = {
   name: string;
@@ -18,6 +56,19 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    name: "Shorex Recycling Platform",
+    context:
+      "A recycling logistics platform taken from client discovery through design to live deployment.",
+    role: "Product Architect & delivery lead",
+    impact: [
+      "Ran requirement-gathering sessions directly with the client and turned them into clear, testable specs",
+      "Designed the mockups and user flows for every role, then took them through client approval",
+      "Built out the approved designs feature by feature, so what shipped matched what was signed off",
+      "Delivered mobile apps plus admin dashboards with role-based access, then handled rollout and post-launch fixes",
+    ],
+    tags: ["Product Architecture", "Requirements to Mockups", "Mobile", "Logistics"],
+  },
   {
     name: "SaaS Property Rental Platform",
     context:
@@ -31,28 +82,16 @@ export const projects: Project[] = [
     tags: ["SaaS", "Payments", "Client Delivery"],
   },
   {
-    name: "Shorex Recycling Platform",
+    name: "Lead Intelligence & Automation Platform",
     context:
-      "Managed a recycling logistics platform from design to live deployment.",
-    role: "Delivery ownership",
+      "A product I own end to end, built to automate opportunity discovery as a multi-step workflow rather than a single script.",
+    role: "Solo owner — architecture to live release",
     impact: [
-      "Connected customers, drivers, and warehouse teams in one flow",
-      "Delivered mobile apps plus admin dashboards with role-based access",
-      "Handled rollout and post-launch fixes with the client team",
+      "Owned the full cycle: product definition, architecture, build, and release",
+      "Designed an agentic workflow that finds, filters, and ranks opportunities without manual triage",
+      "Built with AI in the loop for prototyping and implementation, reviewed and tested like any other codebase",
     ],
-    tags: ["Mobile", "Logistics", "Role-based Access"],
-  },
-  {
-    name: "Freelance Lead Intelligence Platform",
-    context:
-      "A personal product exploring practical automation in opportunity discovery.",
-    role: "Solo owner — planning to live release",
-    impact: [
-      "Owned the full cycle: planning, architecture, development, release",
-      "Focused on real, useful automation rather than hype",
-      "An ongoing learning project kept intentionally small and practical",
-    ],
-    tags: ["Personal Product", "Automation", "Full Ownership"],
+    tags: ["Agentic Automation", "AI-Integrated App", "Full Ownership"],
   },
   {
     name: "Doubdt Mind Educational Platform",
@@ -79,12 +118,20 @@ export const principles: Principle[] = [
     body: "I spend time getting requirements and scope clear early. It saves weeks later.",
   },
   {
+    title: "Design before build",
+    body: "Flows and mockups get agreed with the client first. Development starts once everyone has seen the same thing.",
+  },
+  {
     title: "Visible progress",
     body: "Stakeholders and teams always know where things stand — no late surprises.",
   },
   {
     title: "Quality is part of delivery",
     body: "I treat testing gaps and requirement mismatches as delivery issues, not afterthoughts.",
+  },
+  {
+    title: "Build with AI, verify like an engineer",
+    body: "I develop products with the help of AI — prototypes, automations, integrations — and hold everything it produces to the same review and testing standard as the rest of the codebase.",
   },
   {
     title: "Calm under changing priorities",
@@ -98,11 +145,26 @@ export type JourneyItem = {
 };
 
 export const journey: JourneyItem[] = [
-  { period: "2019", title: "Started in QA" },
-  { period: "2020–2024", title: "Project Manager — 50+ international client projects" },
-  { period: "2024–Present", title: "Product Manager & QA Lead (Remote, Saudi Arabia)" },
+  {
+    period: "2019–2020",
+    title: "Started in QA, then moved into project management",
+  },
+  {
+    period: "2020–2024",
+    title:
+      "Project Manager — 50+ international client projects, cross-functional team of 20",
+  },
+  {
+    period: "2024–2025",
+    title: "Product Manager & QA Lead (Saudi Arabia, fully remote)",
+  },
+  {
+    period: "2025–Present",
+    title: "Scrum Master & Product Architect — product and delivery ownership",
+  },
   {
     period: "Ongoing",
-    title: "Expanding practical automation skills while staying focused on solid delivery",
+    title:
+      "Bringing agentic automation and AI-integrated features into everyday delivery",
   },
 ];

@@ -10,8 +10,8 @@ export default function SelectedWork() {
             Selected work
           </h2>
           <p className="mt-3 max-w-[620px] text-text-secondary">
-            A few projects where I owned delivery from unclear requirements to a
-            shipped, working product.
+            A few projects where I owned the path from unclear requirements to
+            approved designs to a shipped, working product.
           </p>
         </Reveal>
 

@@ -12,9 +12,11 @@ export default function Journey() {
             </h2>
             <p className="mt-4 max-w-[420px] text-text-secondary">
               I started in QA, moved into managing delivery for dozens of
-              international clients, and now lead product and quality for a
-              remote team. Each step taught me something concrete about shipping
-              software that actually works.
+              international clients, and now run Scrum and product architecture
+              for a product team — including the AI-integrated features and
+              agentic automation that increasingly sit inside that work. Each
+              step taught me something concrete about shipping software that
+              actually works.
             </p>
           </Reveal>
 
