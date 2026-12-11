@@ -36,6 +36,13 @@ export default function Hero() {
             >
               Get in Touch
             </Link>
+            <a
+              href={site.resume}
+              download
+              className="rounded-full px-2 py-3 text-sm font-medium text-accent underline underline-offset-4 transition-colors hover:text-accent-soft"
+            >
+              Download Resume
+            </a>
           </div>
         </div>
       </div>

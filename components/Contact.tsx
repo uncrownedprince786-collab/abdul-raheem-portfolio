@@ -21,6 +21,7 @@ export default function Contact() {
       email: (form.elements.namedItem("email") as HTMLInputElement).value,
       message: (form.elements.namedItem("message") as HTMLTextAreaElement)
         .value,
+      website: (form.elements.namedItem("website") as HTMLInputElement).value,
     };
 
     try {
@@ -70,6 +71,16 @@ export default function Contact() {
                 </a>
               </p>
               <p>
+                <span className="text-text-secondary">Resume&nbsp;&nbsp;</span>
+                <a
+                  href={site.resume}
+                  download
+                  className="text-accent underline underline-offset-4"
+                >
+                  Download PDF
+                </a>
+              </p>
+              <p>
                 <span className="text-text-secondary">LinkedIn&nbsp;&nbsp;</span>
                 <a
                   href={site.linkedin}
@@ -84,7 +95,7 @@ export default function Contact() {
           </Reveal>
 
           <Reveal delay={80}>
-            <form onSubmit={onSubmit} className="space-y-4">
+            <form onSubmit={onSubmit} noValidate={false} className="relative space-y-4">
               <div>
                 <label htmlFor="name" className="mb-1.5 block text-sm text-text-secondary">
                   Name
@@ -93,7 +104,9 @@ export default function Contact() {
                   id="name"
                   name="name"
                   required
-                  className="w-full rounded-lg border border-border bg-bg px-4 py-2.5 text-[15px] text-text outline-none transition-colors focus:border-accent"
+                  maxLength={100}
+                  autoComplete="name"
+                  className="w-full rounded-lg border border-border bg-bg px-4 py-2.5 text-[16px] sm:text-[15px] text-text outline-none transition-colors focus:border-accent"
                 />
               </div>
               <div>
@@ -105,7 +118,9 @@ export default function Contact() {
                   name="email"
                   type="email"
                   required
-                  className="w-full rounded-lg border border-border bg-bg px-4 py-2.5 text-[15px] text-text outline-none transition-colors focus:border-accent"
+                  maxLength={254}
+                  autoComplete="email"
+                  className="w-full rounded-lg border border-border bg-bg px-4 py-2.5 text-[16px] sm:text-[15px] text-text outline-none transition-colors focus:border-accent"
                 />
               </div>
               <div>
@@ -116,9 +131,16 @@ export default function Contact() {
                   id="message"
                   name="message"
                   required
+                  maxLength={5000}
                   rows={5}
-                  className="w-full resize-y rounded-lg border border-border bg-bg px-4 py-2.5 text-[15px] text-text outline-none transition-colors focus:border-accent"
+                  className="w-full resize-y rounded-lg border border-border bg-bg px-4 py-2.5 text-[16px] sm:text-[15px] text-text outline-none transition-colors focus:border-accent"
                 />
+              </div>
+
+              {/* Honeypot. Hidden from people and assistive tech; bots fill it. */}
+              <div aria-hidden className="absolute left-[-9999px] h-0 w-0 overflow-hidden">
+                <label htmlFor="website">Website</label>
+                <input id="website" name="website" type="text" tabIndex={-1} autoComplete="off" />
               </div>
 
               <button

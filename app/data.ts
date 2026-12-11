@@ -7,6 +7,7 @@ export const site = {
   linkedin: "https://linkedin.com/in/abdul-raheem-3489b3107",
   linkedinLabel: "linkedin.com/in/abdul-raheem-3489b3107",
   url: "https://abdulraheem-pm.vercel.app",
+  resume: "/Abdul-Raheem-Resume.pdf",
   availability:
     "Open to remote roles worldwide, and open to relocation for the right team.",
   keywords: [
